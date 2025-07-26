@@ -1,7 +1,7 @@
 <div align="center">
 <br><br><br>
 
-**The Acrylic wiki is located [here](https://wiki.anpang.fun/acr).**
+**The Acrylic wiki is located [here](https://wiki.anpang.lol/acr).**
 
 Seriously, who uses Github wikis?
 
